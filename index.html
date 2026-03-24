@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Основной контейнер калькулятора-->
+    <div class="calculator" id="calculator">
+       
+        <!-- Шапка с заголовком и переключателем темы-->
+        <div class="header">
+            <h1>🧮Калькулятор</h1>
+            <!-- Кнопка переключения темы-->
+            <button class="theme-toggle" id="themeToggle" title="Сменить тему">
+                🌙
+            </button>
+        </div>
+       
+        <!-- Блок для отображения текущего времени-->
+        <div class="time-display" id="timeDisplay">
+
+        </div>
+       
+        <!-- ОСНОВНЫЕ ПОЛЯ ДЛЯ ВВОДА-->
+        <div class="input-group">
+            <div class="input-wrapper">
+                <label>Число 1</label>
+                <input type="text" id="num1" placeholder="Введите число 1" autocomplete="off">
+            </div>
+            <div class="input-wrapper">
+                <label>Число 2</label>
+                <input type="text" id="num2" placeholder="Введите число 2" autocomplete="off">
+            </div>
+        </div>
+       
+        <!-- БЛОК С ОСНОВНЫМИ КНОПКАМИ-->
+        <div class="buttons-primary">
+            <button class="btn-op" id="btn-add">➕ Сложение</button>
+            <button class="btn-op" id="btn-sub">➖ Вычитание</button>
+            <button class="btn-op" id="btn-mul">✖️ Умножение</button>
+            <button class="btn-op" id="btn-div">➗ Деление</button>
+            <button class="btn-op" id="btn-pow">🔢 Степень</button>
+        </div>
+       
+        <!--ДОПОЛНИТЕЛЬНЫЕ ОПЕРАЦИИ -->
+        <div class="buttons-secondary">
+           <!-- <button class="btn-special" id="btn-sqrt">√ Квадратный корень</button>-->
+            <button class="btn-clear" id="btn-clear">🗑️ Очистить всё</button>
+        </div>
+       
+        <!--ОКНО РЕЗУЛЬТАТА -->
+        <div class="result-area">
+            <div class="result-label">Результат:</div>
+            <div class="result" id="result">
+                0
+            </div>
+        </div>
+       
+        <!--ИСТОРИЯ ВЫЧИСЛЕНИЙ -->
+        <div class="history-area">
+            <div class="history-header">
+                <span>📜 История вычислений</span>
+                <button class="clear-history" id="clearHistory" title="Очистить историю">🗑️</button>
+            </div>
+            <div class="history-list" id="historyList">
+                <div class="history-empty">Пока нет операций</div>
+            </div>
+        </div>
+       
+        <!-- Подсказка для пользователя-->
+        <div class="info-hint">
+            💡 Подсказка: Нажмите Enter для быстрого вычисления
+        </div>
+    </div>
+   
+    <!-- Подключаем JavaScript-->
+    <script src="script.js"></script>
+</body>
+</html>
